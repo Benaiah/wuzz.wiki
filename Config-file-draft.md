@@ -3,6 +3,15 @@
 [TOML](https://github.com/toml-lang/toml)
 
 
+## Location
+
+OS  | Path
+----|----------------------------
+Linux | `~/.config/wuzz/config`
+OSX | ?
+Windows | ?
+
+
 ## Scheme Proposal
 
 ### Sections
